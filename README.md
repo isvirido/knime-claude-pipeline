@@ -85,4 +85,4 @@ For high-volume use, switch to `claude-haiku-4-5` to reduce cost by ~5x.
 ## Author
 
 BI Developer | KNIME + Claude API Integration  
-[LinkedIn](www.linkedin.com/in/irinasviridova) · [Portfolio](https://portfolio.isvirido-bi.workers.dev)
+[LinkedIn](https://www.linkedin.com/in/irinasviridova) · [Portfolio](https://portfolio.isvirido-bi.workers.dev)
