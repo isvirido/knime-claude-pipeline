@@ -23,9 +23,8 @@ CSV Reader → Row Sampler → String Manipulation (build prompt)
           → String Manipulation (clean output) → Column Filter → CSV Writer
 ```
 
-![KNIME Workflow](screenshots/KNIME_complete_workflow.png)
-
-![Results Table](screenshots/KNIME_final_result.png)
+![KNIME Workflow](KNIME_complete_workflow.png)
+![Results Table](KNIME_final_result.png)
 
 ## Business Use Cases
 
@@ -86,4 +85,4 @@ For high-volume use, switch to `claude-haiku-4-5` to reduce cost by ~5x.
 ## Author
 
 BI Developer | KNIME + Claude API Integration  
-[LinkedIn](#) · [Portfolio](#)
+[LinkedIn](www.linkedin.com/in/irinasviridova) · [Portfolio](https://portfolio.isvirido-bi.workers.dev)
